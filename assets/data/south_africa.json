@@ -1,0 +1,383 @@
+{
+  "provinces": [
+    {
+      "id": "ec",
+      "name": "Eastern Cape",
+      "municipalities": [
+        {
+          "id": "ec_nelson_mandela_bay",
+          "name": "Nelson Mandela Bay Municipality",
+          "suburbs": [
+            "Port Elizabeth",
+            "Uitenhage",
+            "Walmer",
+            "Humewood",
+            "Summerstrand",
+            "Algoa Bay",
+            "Strand",
+            "Bethelsdorp"
+          ]
+        },
+        {
+          "id": "ec_buffalo_city",
+          "name": "Buffalo City Municipality",
+          "suburbs": [
+            "East London",
+            "Amalinda",
+            "Beacon Bay",
+            "Gonubie",
+            "Nahoon",
+            "Quigney",
+            "Berea",
+            "Southernwood"
+          ]
+        },
+        {
+          "id": "ec_sundays_river",
+          "name": "Sundays River Valley Municipality",
+          "suburbs": [
+            "Uitenhage",
+            "Despatch",
+            "Motherwell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fs",
+      "name": "Free State",
+      "municipalities": [
+        {
+          "id": "fs_mangaung",
+          "name": "Mangaung Metropolitan Municipality",
+          "suburbs": [
+            "Bloemfontein",
+            "Westdene",
+            "Willows",
+            "Heatherdale",
+            "Fauna",
+            "Fleurdal",
+            "Universitas",
+            "Brandwag"
+          ]
+        },
+        {
+          "id": "fs_kopanong",
+          "name": "Kopanong Local Municipality",
+          "suburbs": [
+            "Welkom",
+            "Meloding",
+            "Bronville",
+            "Thabong",
+            "Reitz"
+          ]
+        },
+        {
+          "id": "fs_sol_plaatjie",
+          "name": "Sol Plaatje Municipality",
+          "suburbs": [
+            "Kimberley",
+            "Galeshewe",
+            "Greenpoint",
+            "Beaconsfield"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gp",
+      "name": "Gauteng",
+      "municipalities": [
+        {
+          "id": "gp_city_of_johannesburg",
+          "name": "City of Johannesburg Metropolitan Municipality",
+          "suburbs": [
+            "Sandton",
+            "Midrand",
+            "Rosebank",
+            "Woodmead",
+            "Sunninghill",
+            "Bryanston",
+            "Alexandra",
+            "Soweto",
+            "Randburg",
+            "Melville",
+            "Parkhurst",
+            "Hillbrow",
+            "Berea"
+          ]
+        },
+        {
+          "id": "gp_city_of_tshwane",
+          "name": "City of Tshwane Metropolitan Municipality",
+          "suburbs": [
+            "Pretoria",
+            "Hatfield",
+            "Menlyn",
+            "Brooklyn",
+            "Silverlakes",
+            "Wonderboom",
+            "Atteridgeville",
+            "Pretoria West",
+            "Sunnyside"
+          ]
+        },
+        {
+          "id": "gp_ekurhuleni",
+          "name": "Ekurhuleni Metropolitan Municipality",
+          "suburbs": [
+            "Springs",
+            "Brakpan",
+            "Nigel",
+            "Kinross",
+            "Germiston",
+            "Benoni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kzn",
+      "name": "KwaZulu-Natal",
+      "municipalities": [
+        {
+          "id": "kzn_ethekwini",
+          "name": "eThekwini Metropolitan Municipality",
+          "suburbs": [
+            "Durban",
+            "Berea",
+            "Morningside",
+            "Glenwood",
+            "Bluff",
+            "Umhlanga",
+            "Westville",
+            "Phoenix",
+            "Umlazi",
+            "Kensington",
+            "Durban North",
+            "Durban South"
+          ]
+        },
+        {
+          "id": "kzn_umsunduzi",
+          "name": "Umsunduzi Municipality",
+          "suburbs": [
+            "Pietermaritzburg",
+            "Edendale",
+            "Imbali",
+            "Mkondeni",
+            "Wembley"
+          ]
+        },
+        {
+          "id": "kzn_amajuba",
+          "name": "Amajuba District Municipality",
+          "suburbs": [
+            "Newcastle",
+            "Osizweni",
+            "Madadeni",
+            "Embalenhle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lp",
+      "name": "Limpopo",
+      "municipalities": [
+        {
+          "id": "lp_capricorn",
+          "name": "Capricorn District Municipality",
+          "suburbs": [
+            "Polokwane",
+            "Seshego",
+            "Nirvana",
+            "Mankweng",
+            "Diphakong",
+            "Flora Park"
+          ]
+        },
+        {
+          "id": "lp_vhembe",
+          "name": "Vhembe District Municipality",
+          "suburbs": [
+            "Thohoyandou",
+            "Vuwani",
+            "Mphephu",
+            "Malamba",
+            "Sibisi"
+          ]
+        },
+        {
+          "id": "lp_mopani",
+          "name": "Mopani District Municipality",
+          "suburbs": [
+            "Tzaneen",
+            "Nkowankowa",
+            "Lenyenye",
+            "Haenertsburg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mp",
+      "name": "Mpumalanga",
+      "municipalities": [
+        {
+          "id": "mp_mbombela",
+          "name": "Mbombela Local Municipality",
+          "suburbs": [
+            "Nelspruit",
+            "Kanyamazane",
+            "Mbombela",
+            "Pienaar",
+            "White River"
+          ]
+        },
+        {
+          "id": "mp_nkangala",
+          "name": "Nkangala District Municipality",
+          "suburbs": [
+            "Witbank",
+            "Khanyamazane",
+            "Rondavel",
+            "Wilge",
+            "Vosman",
+            "Secunda"
+          ]
+        },
+        {
+          "id": "mp_gert_sibande",
+          "name": "Gert Sibande District Municipality",
+          "suburbs": [
+            "Ermelo",
+            "Carolina",
+            "Piet Retief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nc",
+      "name": "Northern Cape",
+      "municipalities": [
+        {
+          "id": "nc_sol_plaatjie",
+          "name": "Sol Plaatje Municipality",
+          "suburbs": [
+            "Kimberley",
+            "Galeshewe",
+            "Greenpoint",
+            "Beaconsfield"
+          ]
+        },
+        {
+          "id": "nc_!kheis",
+          "name": "!Kheis Local Municipality",
+          "suburbs": [
+            "Upington",
+            "Pabalelo",
+            "Roodepan",
+            "Ritchie"
+          ]
+        },
+        {
+          "id": "nc_emthanjeni",
+          "name": "Emthanjeni Local Municipality",
+          "suburbs": [
+            "De Aar",
+            "Abrahamskraal",
+            "Warrenton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nw",
+      "name": "North West",
+      "municipalities": [
+        {
+          "id": "nw_rustenburg",
+          "name": "Rustenburg Local Municipality",
+          "suburbs": [
+            "Rustenburg",
+            "Boitekong",
+            "Phokeng",
+            "Tlhabane"
+          ]
+        },
+        {
+          "id": "nw_matlosana",
+          "name": "Matlosana Local Municipality",
+          "suburbs": [
+            "Klerksdorp",
+            "Jouberton",
+            "Ikageng",
+            "Ganyesa"
+          ]
+        },
+        {
+          "id": "nw_madibeng",
+          "name": "Madibeng Local Municipality",
+          "suburbs": [
+            "Mafikeng",
+            "Mahikeng",
+            "Molefe",
+            "Ramodibe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wc",
+      "name": "Western Cape",
+      "municipalities": [
+        {
+          "id": "wc_city_of_cape_town",
+          "name": "City of Cape Town Metropolitan Municipality",
+          "suburbs": [
+            "Cape Town CBD",
+            "Camps Bay",
+            "Clifton",
+            "Constantia",
+            "Fresnaye",
+            "Hout Bay",
+            "Kalk Bay",
+            "Lakeside",
+            "Newlands",
+            "Platteklip",
+            "Sea Point",
+            "Tamboerskloof",
+            "Woodstock",
+            "Observatory",
+            "Gardens",
+            "Wynberg",
+            "Strand"
+          ]
+        },
+        {
+          "id": "wc_stellenbosch",
+          "name": "Stellenbosch Local Municipality",
+          "suburbs": [
+            "Stellenbosch",
+            "Jonkershoek",
+            "Kayamandi",
+            "Cloetesville"
+          ]
+        },
+        {
+          "id": "wc_george",
+          "name": "George Local Municipality",
+          "suburbs": [
+            "George",
+            "Parkside",
+            "Heatherlands",
+            "Beachfront",
+            "Outeniqua"
+          ]
+        }
+      ]
+    }
+  ]
+}

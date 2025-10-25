@@ -1,0 +1,377 @@
+[
+  {
+    "id": "1",
+    "name": "Ella Drawstring Top",
+    "description": "Elegant drawstring top with modern silhouette. Perfect for casual and semi-formal occasions.",
+    "price": 1299.00,
+    "category": "Tops",
+    "subcategory": "Drawstring Tops",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["White", "Black", "Beige"],
+    "stock": 15,
+    "rating": 4.8,
+    "reviewCount": 24,
+    "isFeatured": true,
+    "isNew": true,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_2ca47184-bca8-4f1a-ada5-f6977ecf2deb_540x.png?v=1759908355",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_8b49e361-d949-4dbe-b5cf-a75f68e198a0_540x.png?v=1759908355",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_b4ea2d95-eaeb-4427-8dd6-acb921ce5f43_540x.png?v=1759908355"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Tae Drawstring Top",
+    "description": "Contemporary drawstring design with versatile styling options. A wardrobe essential.",
+    "price": 1399.00,
+    "category": "Tops",
+    "subcategory": "Drawstring Tops",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Cream", "Navy", "Olive"],
+    "stock": 20,
+    "rating": 4.7,
+    "reviewCount": 18,
+    "isFeatured": true,
+    "isNew": true,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Atelier_Drawstring_Top_540x.png?v=1755272437",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_e203cf91-b879-4d49-8e83-225ee03c5e8b_540x.png?v=1755272437",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_dc39c18f-5d45-4741-a4cd-9c3604724c7d_540x.png?v=1754923822",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_0a89312f-36b5-4565-8ac9-ce806600e83d_540x.png?v=1754923822",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_52493622-394c-498e-a401-6141214b0b5a_540x.png?v=1753370345"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Gracie Drawstring Mini Dress",
+    "description": "Chic mini dress with adjustable drawstring detail. Perfect for summer evenings and special occasions.",
+    "price": 1899.00,
+    "category": "Dresses",
+    "subcategory": "Mini Dresses",
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": ["White", "Floral Print"],
+    "stock": 12,
+    "rating": 4.9,
+    "reviewCount": 32,
+    "isFeatured": true,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL121_540x.png?v=1723220244",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Resort25_41_540x.png?v=1723220783",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL122_540x.png?v=1723220243",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL123_540x.png?v=1723220244",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL125_540x.png?v=1723220245"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Mimina Dress",
+    "description": "Sophisticated one-shoulder satin dress. Elegant and timeless for evening events.",
+    "price": 2499.00,
+    "category": "Dresses",
+    "subcategory": "Evening Dresses",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Black"],
+    "stock": 8,
+    "rating": 5.0,
+    "reviewCount": 15,
+    "isFeatured": true,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_One_shoulder_black_satin_dress_540x.png?v=1755272226",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_df7c9fc1-1c5b-487a-a250-2d333dc1ac41_540x.png?v=1753260960",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_90f9c1eb-5788-4ad0-abf3-59a4cad6219c_540x.png?v=1753260959"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Ayana Drape Dress",
+    "description": "Beautiful draped silhouette with floral accents. Resort-ready elegance.",
+    "price": 2299.00,
+    "category": "Dresses",
+    "subcategory": "Drape Dresses",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Floral"],
+    "stock": 10,
+    "rating": 4.8,
+    "reviewCount": 28,
+    "isFeatured": true,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Atelier_flower_540x.png?v=1723223296",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Resort25_42_540x.png?v=1723222009",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Atelier_flower_2_540x.png?v=1723223336",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Atelier_4_540x.png?v=1723223390",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL186_540x.png?v=1723221898"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Goya Dress",
+    "description": "Modern cut with clean lines. Versatile dress for multiple occasions.",
+    "price": 1999.00,
+    "category": "Dresses",
+    "subcategory": "Day Dresses",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Black"],
+    "stock": 14,
+    "rating": 4.6,
+    "reviewCount": 21,
+    "isFeatured": false,
+    "isNew": true,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/Goya_Dress_4_540x.png?v=1754923769",
+      "https://anissampungwe.com/cdn/shop/files/Goya_Dress_1_540x.png?v=1754923769",
+      "https://anissampungwe.com/cdn/shop/files/Goya_Dress_3_540x.png?v=1754923769"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Mei Dress II",
+    "description": "Updated version of our classic Mei design. Refined elegance meets comfort.",
+    "price": 2199.00,
+    "category": "Dresses",
+    "subcategory": "Evening Dresses",
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": ["Champagne", "Blush"],
+    "stock": 9,
+    "rating": 4.9,
+    "reviewCount": 19,
+    "isFeatured": true,
+    "isNew": true,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_57_6155b9b2-f1e8-490a-8b3b-a0120bddbbd7_540x.png?v=1755009229",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_58_91e78ef5-4195-4617-94fb-722680b8547a_540x.png?v=1755009229",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_59_badbac75-4d7f-4363-99fa-d10f50f5d329_540x.png?v=1755009229",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_56_a66dc7ca-52a5-4094-a99d-62e3e5197a44_540x.png?v=1755009050"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Mei Drape Dress",
+    "description": "Graceful draping with sophisticated styling. Perfect for evening elegance.",
+    "price": 2399.00,
+    "category": "Dresses",
+    "subcategory": "Drape Dresses",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Ivory", "Sage"],
+    "stock": 11,
+    "rating": 4.8,
+    "reviewCount": 25,
+    "isFeatured": false,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_28_540x.png?v=1748280685",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_29_540x.png?v=1748280685",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_27_540x.png?v=1748280438"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Alma Dress",
+    "description": "Timeless design with modern touches. A statement piece for special occasions.",
+    "price": 2599.00,
+    "category": "Dresses",
+    "subcategory": "Evening Dresses",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Red", "Navy"],
+    "stock": 7,
+    "rating": 5.0,
+    "reviewCount": 12,
+    "isFeatured": true,
+    "isNew": true,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_fb528292-359e-4711-bbfd-9f9dc540077f_540x.png?v=1757046704",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_8954d9db-2a3d-42a5-9567-6f8b5c5474a3_540x.png?v=1757046703",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_c0b2371a-6f66-43e1-907c-53ce2dc1d2f6_540x.png?v=1757046704",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_cfe04172-b2e8-405d-afdd-ee00d316aea2_540x.png?v=1757046703"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Faustia Dress",
+    "description": "Bold and beautiful evening dress. Designed to make a statement.",
+    "price": 2799.00,
+    "category": "Dresses",
+    "subcategory": "Evening Dresses",
+    "sizes": ["S", "M", "L"],
+    "colors": ["Emerald", "Ruby"],
+    "stock": 6,
+    "rating": 4.9,
+    "reviewCount": 14,
+    "isFeatured": true,
+    "isNew": true,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_b2f7f9d1-4669-44b4-85f6-3d49f78f897c_540x.png?v=1757044389",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_7a5bdc21-866c-472f-86c9-4283bd5418ab_540x.png?v=1757044389",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_95fb62f0-0a5d-4400-b818-2db737fa546d_540x.png?v=1757044334",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_1fe1b7ca-8d66-49d3-a947-6c9bae7eb187_540x.png?v=1757044389"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Bow Dress",
+    "description": "Charming bow detail dress. Feminine and sophisticated.",
+    "price": 1899.00,
+    "category": "Dresses",
+    "subcategory": "Day Dresses",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Pink", "White"],
+    "stock": 16,
+    "rating": 4.7,
+    "reviewCount": 30,
+    "isFeatured": false,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_04a49b23-02a9-4af7-b4aa-222b127ea2e2_540x.png?v=1755524019",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_4c83dc6e-5a85-418f-b5ca-7bf834ecc976_540x.jpg?v=1755524019",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_3d34245a-d1cf-4caf-93d1-36d591b60c23_540x.png?v=1755523766",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_3b5da55d-e374-48b2-9b8d-a05b3e0d467c_540x.png?v=1755523766"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Pearly Dress",
+    "description": "Embellished with pearl details. Luxurious and elegant.",
+    "price": 2899.00,
+    "category": "Dresses",
+    "subcategory": "Evening Dresses",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Champagne"],
+    "stock": 5,
+    "rating": 5.0,
+    "reviewCount": 22,
+    "isFeatured": true,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_34_540x.png?v=1754923742",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_38_540x.png?v=1754923742",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_37_540x.png?v=1754923742",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweSS25_36_540x.png?v=1753110732"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Lila Slip Dress",
+    "description": "Silky slip dress with elegant drape. Perfect for layering or wearing alone.",
+    "price": 1599.00,
+    "category": "Dresses",
+    "subcategory": "Slip Dresses",
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": ["Black", "Champagne", "Lilac"],
+    "stock": 18,
+    "rating": 4.8,
+    "reviewCount": 26,
+    "isFeatured": false,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL105_540x.png?v=1722247943",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL104_540x.png?v=1722247943",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Resort25_34_540x.png?v=1722257321"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Salvi Cocktail Dress",
+    "description": "Show-stopping cocktail dress. Perfect for parties and celebrations.",
+    "price": 2399.00,
+    "category": "Dresses",
+    "subcategory": "Cocktail Dresses",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Red", "Black"],
+    "stock": 10,
+    "rating": 4.9,
+    "reviewCount": 31,
+    "isFeatured": true,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL56_540x.png?v=1721991740",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Resort25_27_540x.png?v=1722255463",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL51_540x.png?v=1721991740",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL52_540x.png?v=1721991740"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Reema Cocktail Dress",
+    "description": "Glamorous cocktail dress with modern silhouette. Event-ready elegance.",
+    "price": 2499.00,
+    "category": "Dresses",
+    "subcategory": "Cocktail Dresses",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Gold", "Silver"],
+    "stock": 8,
+    "rating": 5.0,
+    "reviewCount": 17,
+    "isFeatured": true,
+    "isNew": true,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL201_540x.png?v=1722244919",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Resort25_22_540x.png?v=1722254877",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL205_540x.png?v=1722244919",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL203_540x.png?v=1722244919"
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Fika Strapless Top",
+    "description": "Chic strapless top for versatile styling. Perfect for summer and special occasions.",
+    "price": 1199.00,
+    "category": "Tops",
+    "subcategory": "Strapless Tops",
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": ["White", "Black", "Coral"],
+    "stock": 22,
+    "rating": 4.7,
+    "reviewCount": 20,
+    "isFeatured": false,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL42_540x.png?v=1721993563",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL41_540x.png?v=1721993563",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Resort25_12_540x.png?v=1722252995"
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Sela Strapless Dress",
+    "description": "Elegant strapless dress with flattering fit. A timeless wardrobe staple.",
+    "price": 2199.00,
+    "category": "Dresses",
+    "subcategory": "Strapless Dresses",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Black", "Navy", "Burgundy"],
+    "stock": 13,
+    "rating": 4.8,
+    "reviewCount": 23,
+    "isFeatured": false,
+    "isNew": false,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL151_540x.png?v=1722249533",
+      "https://anissampungwe.com/cdn/shop/files/Anissa_Mpungwe_Resort25_2_540x.png?v=1722249715",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL155_540x.png?v=1722249533",
+      "https://anissampungwe.com/cdn/shop/files/AnissaMpungweL154_540x.png?v=1722249534"
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Nona Dress",
+    "description": "Contemporary design with unique details. Stand out with modern elegance.",
+    "price": 2099.00,
+    "category": "Dresses",
+    "subcategory": "Day Dresses",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Mint", "Lavender"],
+    "stock": 15,
+    "rating": 4.6,
+    "reviewCount": 18,
+    "isFeatured": true,
+    "isNew": true,
+    "images": [
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_c63d703c-b0f6-4612-89a0-39f8846ec8e7_540x.png?v=1755264324",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_cf274dc3-9d84-4cd0-b046-8a9e675fbc22_540x.png?v=1755264564",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_d3180410-7819-427a-affd-cf0ddfe75809_540x.png?v=1755264324",
+      "https://anissampungwe.com/cdn/shop/files/rn-image_picker_lib_temp_177428e7-3cf4-4fe5-b5ca-1c3e317781de_540x.png?v=1755264324"
+    ]
+  }
+]
